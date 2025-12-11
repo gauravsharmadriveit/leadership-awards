@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "issuenumber": "John Doe", 
+        "image": "src/assets/slider/slider1.webp",
+        "url": "http://www.google.com"
+
+    }
+]

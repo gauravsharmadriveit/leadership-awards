@@ -1,0 +1,18 @@
+[
+    {
+      "id": 1,      
+      "image": "../../slider/slider1.webp" ,
+      "imagemobile": "../../slider/slider1-mobile.webp"  
+       
+   },
+    {
+      "id": 2,      
+       "image": "../../slider/slider2.webp",
+       "imagemobile": "../../slider/slider3-mobile.webp"  
+   },
+    {
+      "id": 3,      
+       "image": "../../slider/slider3.webp",
+       "imagemobile": "../../slider/slider3-mobile.webp"     
+   }
+]

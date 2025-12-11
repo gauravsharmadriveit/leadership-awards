@@ -1,0 +1,111 @@
+ [
+{   "id": 1,
+    "title": "Leadership Achievement Awards",
+    "image": "./../awards/leadership.webp",
+    "links": [
+      {
+        "label": "The William “Bill” Seidman Lifetime Achievement in Leadership",
+        "url": "http://www.asianbankerawards.com/leadership/"
+      },
+      {
+        "label": "The Asian Banker Leadership Achievement Awards for the Asia Pacific region",
+        "url": "http://www.asianbankerawards.com/leadership/"
+      },
+      {
+        "label": "The Best Managed Bank Awards",
+        "url": "http://www.asianbankerawards.com/leadership/"
+      },
+      {
+        "label": "The Promising Young Bankers Awards",
+        "url": "http://www.asianbankerawards.com/leadership/"
+      }
+    ]
+  },
+  {   "id": 2,
+    "title": "Business Achievement Awards",
+    "image": "./../awards/achievement.webp",
+    "links": [
+      {
+        "label":"Transaction Banking Awards",
+        "url": "http://www.asianbankerawards.com/transactionbanking/"
+      },
+      {
+       "label":"Technology Innovation Awards",
+        "url": "http://www.asianbankerawards.com/technology/"
+      },
+      {
+       "label":"Excellence in Retail Financial Services Awards",
+        "url": "http://awards.asianbankerforums.com/retailfinancial"
+      },
+      {
+        "label":"Risk Management Awards",
+        "url": "http://www.asianbankerawards.com/riskmanagement/"
+      },
+      {
+       "label":"Financial Markets Awards",
+        "url": "http://www.asianbankerawards.com/financialmarkets/"
+      },
+      {
+        "label":"Regulation and Supervision Awards",
+        "url": "http://www.asianbankerawards.com/regulation&supervision/"
+      },
+      {
+        "label":"Bankers’ Choice Awards",
+        "url": "https://www.asianbankerawards.com/bankers-choice/"
+      }
+    ]
+  },
+  {   "id": 3,
+    "title": "Country Awards",
+    "image": "./../awards/country.webp",
+    "links": [
+      {
+        "label": "China Country Awards",
+        "url": "https://www.asianbankerawards.com/chinaawards/"
+      },
+      {
+        "label": "Middle East & Africa Awards",
+        "url": "http://awards.asianbankerforums.com/middle-east-and-africa-awards"
+      },
+      {
+        "label": "Indonesia Country Awards",
+        "url": "http://awards.asianbankerforums.com/indonesia-awards"
+      },
+      {
+        "label": "Korea Country Awards",
+        "url": "http://awards.asianbankerforums.com/korea-awards"
+      },
+      {
+        "label": "Philippine Country Awards",
+        "url": "http://awards.asianbankerforums.com/philippines-awards/"
+      },
+      {
+        "label": "Taiwan Country Awards",
+        "url": "http://awards.asianbankerforums.com/taiwan-awards/"
+      },
+      {
+        "label": "Thailand Country Awards",
+        "url": "http://awards.asianbankerforums.com/thailand-awards"
+      },
+      {
+        "label": "Vietnam Country Awards",
+        "url": "http://awards.asianbankerforums.com/vietnam-awards/"
+      },
+      {
+        "label": "West Africa Country Awards",
+        "url": "http://awards.asianbankerforums.com/west-africa-country-awards/"
+      }
+    ]
+  },
+  {   "id": 4,
+  "title": "Private Banking and Wealth Management Awards",
+  "image": "./../awards/private-bank.webp",
+  "links": [
+    {
+      "label": "China Private Banking and Wealth Management Awards",
+      "url": "https://asianbankerawards.com/china-private-banking/"
+    }
+  ]
+}
+]
+  

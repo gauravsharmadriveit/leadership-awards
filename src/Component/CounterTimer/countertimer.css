@@ -1,0 +1,49 @@
+
+.countertimer-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:10px
+}
+.countdown-timer{
+    --bgcolorcounter: #ffcd7a;
+    background-color: var(--bgcolorcounter);
+    padding: 17px 0;
+}
+.countertimer-title h2{
+    font: 800 20px / 1.5 var(--titlefont);
+    color: var(--black);
+   margin-bottom: 0;
+}
+.countdown-timer .text-value{
+    font: 800 22px / 1.5 var(--titlefont);
+    color: var(--black);
+    margin-bottom: 0;
+    margin-right: 5px;
+}
+.countdown-timer .text-label{
+    font: 500 16px / 1.5 var(--titlefont);
+    color: var(--black);
+    margin-bottom: 0;
+}
+.countdown-timer .separator-line{
+    font-size: 20px;
+    color: var(--bs-black);
+    font-weight: 800;
+}
+
+@media (min-width: 414px) and (max-width: 767px) {
+  
+   .countdown-timer .countertimer-title{
+    flex-grow: column !important;
+    flex-basis: 100% !important;
+    align-items: center     !important;
+   }
+   .countdown-timer .text-label {
+    font: 500 16px / 1.5 var(--titlefont);   
+}
+   .countdown-timer .text-value {
+    font: 800 16px / 1.5 var(--titlefont);   
+}
+  }

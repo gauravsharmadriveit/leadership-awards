@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "name": "Kalyani Nair", 
+        "designation": "Group Chief Digital Officer, Maybank",
+        "depreciation":"As the group chief digital officer, Kalyani Nair holds the responsibility for overseeing all digital channels within Maybank Group. With a passion for digital banking innovation, she has been integral in creating several pioneering services in the online and mobile sectors. Kalyani's primary objective is to drive the digitisation process and revolutionise the way customers engage with the bank. Her educational background includes a masters in corporate communications, complemented by her extensive decade-long experience in the field of digital banking.",
+        "image": "./../spekaers/Kalyani-Nair.png",
+        "linkedin": "https://www.linkedin.com/"
+        
+
+    },
+    {
+        "id": 2,
+        "name": "Pei Si Lai",
+        "designation": "Managing Director, Digital Bank Project, Grab Financial Group",
+        "depreciation":"Pei Si Lai is a seasoned executive with over 25 years of experience in various sectors of the financial industry. Currently serving as the CEO designate of Grab Malaysia's digital bank project, she brings extensive experience in retail banking, wealth management, corporate finance, product and business management, as well as governance. Pei Si has honed her skills and deep customer centricity throughout her career, gaining valuable insights from working in both local and international markets. Prior to her current role, she held the position of managing director and country head, consumer, private and business banking at Standard Chartered in Malaysia.",
+        "image": "./../spekaers/Pei-Si.png",
+        "linkedin": "https://www.linkedin.com/"
+    },
+    {
+        "id": 3,
+        "name": "Yew Choong Chew",
+        "designation": "Chief Data Officer, AmBank Group",
+        "depreciation": "Chew is the current Chief Data Officer in AmBank. He attained a Master's degree and Doctor of Philosophy (Ph.D.) in Information Science and Control Engineering from Nagaoka University of Technology, Japan.\n\nHe has more than 20 years of working experience in software development, large-scale transformations, data analytics and data management, across multiple industry segments – Banking, Telecommunications, Software Services, Education, Research & Development, Publication, Advertisement, Market Expansion Services.\n\nHe has been a technical leader of a wide range of high-impact projects, resulting in 4 patents, with another 3 pending. He is also a co-founder of DIBots IT Solutions Sdn. Bhd., co-founder of Malaysian National Computer Confederation AI Special Interest Group (MNCC-AI SIG) and is appointed as external supervisor for some local universities.",        
+        "image": "./../spekaers/Yew-Choong-Chew.png",
+        "linkedin": "https://www.linkedin.com/"
+    },
+    {
+        "id": 4,
+        "name": "Alan Ni",
+        "designation": "CEO, Touch'n Go Digital",
+        "image": "./../spekaers/Alan-Ni.png",
+        "linkedin": "https://www.linkedin.com/"
+    }
+]

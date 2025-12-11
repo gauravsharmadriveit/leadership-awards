@@ -1,0 +1,71 @@
+.join_us_btn a{
+    --bgcolor:#262a33;
+    background-color: var(--bgcolor);
+    padding:14px 30px 14px 30px;   
+    color: var(--white);
+    font: 800 15px / 1.5 var(--parafont);
+    text-decoration: none;
+}
+.join_us_btn a:hover{
+    --bghover:#990f3d;
+    background-color: var(--bghover);
+    text-decoration: none;
+}
+.speaker_info {
+    --bginfo:#f5f7f9;
+    background-color: var(--bginfo);
+    padding: 15px 15px;
+    text-align: center;
+    height:108px;
+    transition: all 0.3s linear;
+   
+}
+.previous_speakers .speaker_box:hover .speaker_info {
+    background-color: var(--white);
+    box-shadow: 15px 15px 38px 0 rgba(0, 0, 0, 0.1);
+}
+.speaker_info a:hover{
+    text-decoration: none;
+}
+.speaker_info .speakers-name{
+    text-align: center;
+    font: 800 16px / 1.5 var(--parafont);
+    color: var(--black);
+    margin-bottom: 10px;
+}
+.speakers-role{
+    font-size: 13px;
+    font-family: var(--parafont);
+    font-weight: 700;
+    color: var(--black);
+    text-align: center;
+
+}
+.speaker_box .linkdin_icon{
+    padding: 3px 13px;
+    background: var(--themecolor);
+    text-align: center;
+    line-height: 50px;
+    color: var(--white);
+    font-size: 20px;
+    position: absolute;
+    right: 0;
+    top: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    overflow: hidden;
+    transform: translateX(100%);
+    transition: all 0.3s linear;
+    -webkit-transition: all 0.3s linear;
+    -moz-transition: all 0.3s linear;
+    -o-transition: all 0.3s linear;
+    -ms-transition: all 0.3s linear;
+}
+.speaker_box .linkdin_icon a{
+    color: var(--white);
+}
+.speaker_box:hover .linkdin_icon {
+    transform: translateX(0);
+    right: 3px;
+}

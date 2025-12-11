@@ -1,0 +1,20 @@
+.attend_section{
+    background-color: #f5f7f9;
+    padding: 50px 0 0;
+}
+.tabs_wrapper .nav-tabs .nav-link{
+    color: var(--bs-white);
+    border: none;
+    border-radius: 0px;
+    text-transform: uppercase;
+    background-color: #262a33;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: var(--titlefont);
+    text-decoration: none;
+    margin-right:10px;
+    padding: 14px 30px 14px 30px;
+}
+.tabs_wrapper .nav-tabs .nav-link.active{
+    background-color: var(--themecolor);
+}

@@ -1,0 +1,45 @@
+[
+    {
+      "id": 1,
+      "img": "../../leadership-thumbnail.png",
+      "name": "The International Bank Leadership Programme",
+      "date": "20 -24 April 2026",
+      "link": "https://thebankingacademy.com/the-international-bank-leadership-programme"      
+    },
+    {
+      "id": 2,
+      "name": "Indonesia Innovation Study Tour 2025",
+      "img": "../../TBA-Indonesia.png",
+      "date": "19-20 May 2025",
+      "link": "https://thebankingacademy.com/indonesia-innovation-study-tour-2025"      
+    },
+    {
+      "id": 3,
+      "name": "The Asian Banker Summit 2025",
+      "img": "../../TAB-Summit.png",
+      "date": "22 May 2025",
+      "link": "https://theasianbanker.com/summit2025/"      
+    },
+    {
+      "id": 4,
+      "name": "The Risk Olympiad 2025",
+      "img": "../../risk-olympaid.png",
+      "date": "22 May 2025",
+      "link": "https://www.theasianbanker.com/summit2025/the-banking-olympiad-2025/"      
+    },
+    {
+      "id": 5,
+      "name": "Finance Thailand 2025",
+      "img": "../../thailand.png",
+      "date": "24 July 2025",
+      "link": "https://www.theasianbanker.com/finance-philippines-2025/"      
+    },
+    {
+      "id": 5,
+      "name": "Finance Philippines 2025",
+      "img": "../../TAB-FinancePhilippines.webp",
+      "date": "14 August 2025",
+      "link": "https://www.theasianbanker.com/finance-philippines-2025/"      
+    }
+  
+]
