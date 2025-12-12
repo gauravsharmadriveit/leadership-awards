@@ -20,7 +20,7 @@ export default function HomeContent() {
   `;
 
   const paragraphArray = fullText.trim().split('\n\n');
-  const visibleParagraphs = isExpanded ? paragraphArray : paragraphArray.slice(0, 3);
+  const visibleParagraphs = isExpanded ? paragraphArray : paragraphArray.slice(0, 2);
 
   return (
     <>
@@ -36,7 +36,7 @@ export default function HomeContent() {
               {visibleParagraphs.map((para, index) => (
                 <p key={index}>{para.trim()}</p>
               ))}
-              {paragraphArray.length > 3 && (
+              {paragraphArray.length > 2 && (
                 <div className='mt-0 d-block'>
                   <a
                   href="#" 

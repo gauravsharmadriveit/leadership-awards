@@ -49,27 +49,29 @@
 .leadership_details{
         box-shadow: 0px 8px 16px 0px rgba(82, 122, 187, 0.1);
 }
+.leader-box{
+    padding: 10px;
+    background: #f6f6f7;
+    border-radius: 10px;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 10%), 0 2px 4px rgb(0 0 0 / 10%);
+} 
 .leader-box .leadership-img{
     width: 100%;
     height: 100%;
     overflow: hidden;
     position: relative;
-    border-radius:10px 10px 0 0;
+    border-radius:10px;
 }
 .leader-box .leadership-content{
-    margin: -42px 10px 0 10px;
     position: relative;
     border-radius: 6px;
-    padding: 24px 10px 10px 10px;
-    text-align: center;
-    min-height: 125px;
-    box-shadow: 0 1px 2px rgb(0 0 0 / 10%), 0 2px 4px rgb(0 0 0 / 10%);
-    background: var(--white);
-    border-color: var(--white);
+    padding: 20px 10px 20px 10px;
+    min-height: 100px;
+    
 }
 .leader-box .leadership-content p a{
     color: var(--paracolor);
-    font: 600 15px / 1.5 var(--titlefont);
+    font: 700 15px / 1.5 var(--titlefont);
     text-decoration: none;
 }
 .leader-box .leadership-content p a:hover{

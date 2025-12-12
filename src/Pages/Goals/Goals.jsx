@@ -1,4 +1,5 @@
 import React from 'react'
+import { useState } from 'react';
 import { Container, Row, Col  } from 'reactstrap';
 import { LazyLoadImage } from "react-lazy-load-image-component";
 import  leadership  from '../../assets/icons/leadership.svg';
@@ -6,6 +7,7 @@ import  skill  from '../../assets/icons/skill.svg';
 import  ai  from '../../assets/icons/ai.svg';
 import './goals .css';
 export default function Goals() {
+  const [activeIndex, setActiveIndex] = useState(0);
   const goals = [
     {
       img: leadership,
@@ -21,8 +23,11 @@ export default function Goals() {
     },
   ];
   return (
-    <section className='goals_section'>
-      <div className="overlay"></div>
+    <section className='goals_section min-h-screen w-full relative'>
+      <div className="goals-inner absolute inset-0 z-0"
+    style={{
+      background: "radial-gradient(125% 125% at 50% 90%, rgb(255 255 255 / 0%) 40%, rgb(3 62 147) 100%)",
+    }} >
         <Container>
             <Row>
                    <Col xs={12} xl={12} md={12}>
@@ -33,7 +38,7 @@ export default function Goals() {
                     </Col> 
                     {goals.map((goal, index) => (
                     <Col sm={12} lg={4} md={6} key={index}>
-                      <div className='goal-items'>
+                      <div className={activeIndex === index ? "goal-items active" : "goal-items"} onMouseEnter={() => setActiveIndex(index)}>
                         <div className='gloal-border'>
                         <span className="count">{(index + 1).toString().padStart(2, '0')}</span>
                         <div className='goal-icon'>
@@ -53,6 +58,40 @@ export default function Goals() {
               ))}
             </Row>
         </Container>
+        </div>
     </section>
+    // <section className='goals_section'>
+    //   <div className="overlay"></div>
+    //     <Container>
+    //         <Row>
+    //                <Col xs={12} xl={12} md={12}>
+    //                     <div className='title mb-lg-5 mb-3 text-center position-relative'>
+    //                             <h2>The Goals of <span>this Programme</span></h2>
+    //                             <p>These awards are designed with the following goals</p>
+    //                     </div>
+    //                 </Col> 
+    //                 {goals.map((goal, index) => (
+    //                 <Col sm={12} lg={4} md={6} key={index}>
+    //                   <div className='goal-items'>
+    //                     <div className='gloal-border'>
+    //                     <span className="count">{(index + 1).toString().padStart(2, '0')}</span>
+    //                     <div className='goal-icon'>
+    //                       <LazyLoadImage
+    //                         src={goal.img}
+    //                         className='img-fluid'
+    //                         alt='Awards Programmes'
+    //                       />
+                           
+    //                     </div>
+    //                     <div className='goal-content'>
+    //                       <p>{goal.text}</p>
+    //                     </div>
+    //                     </div>
+    //                   </div>
+    //                 </Col>
+    //           ))}
+    //         </Row>
+    //     </Container>
+    // </section>
   )
 }

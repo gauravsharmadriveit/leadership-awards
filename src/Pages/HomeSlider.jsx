@@ -8,13 +8,13 @@ import CountdownTimer from '../Component/CounterTimer/CountdownTimer'
 export default function HomeSlider() {  
   const style={
     banneritem :{
-      borderRadius: "0px",
+      borderRadius: "20px",
       overflow:"hidden"
 
     }
   }
   return (
-    <div className="home-slider mt-lg-0 mt-0">  
+    <div className="home-slider mt-3">  
      <Container >
       <Row>
           <Col sm={12} className="p_sm_0">
