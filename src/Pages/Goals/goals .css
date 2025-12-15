@@ -112,10 +112,10 @@
 .goal-items.active::after{
     height: 100%;
 }
-.goal-items.active:hover::before{
+.goal-items.active::before{
     background: var(--white);
 }
-.goal-items.active:hover .count{
+.goal-items.active .count{
     -webkit-text-stroke: 2px #033e93;
 } 
 

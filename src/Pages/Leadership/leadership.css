@@ -27,7 +27,7 @@
     width: 105px;
     height: 3px;
     position: absolute;
-    left: 50%;
+    left: 54px;
     bottom: 0;
     -webkit-transform: translateX(-50%);
     -moz-transform: translateX(-50%);
@@ -50,42 +50,108 @@
         box-shadow: 0px 8px 16px 0px rgba(82, 122, 187, 0.1);
 }
 .leader-box{
-    padding: 10px;
-    background: #f6f6f7;
-    border-radius: 10px;
-    box-shadow: 0 1px 2px rgb(0 0 0 / 10%), 0 2px 4px rgb(0 0 0 / 10%);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.10);
+  border-radius: 30px;
+  overflow: hidden;
+  border-bottom: 10px solid #eee;
 } 
 .leader-box .leadership-img{
     width: 100%;
     height: 100%;
     overflow: hidden;
     position: relative;
-    border-radius:10px;
+}
+.leader-box .award-icon{
+    position: absolute;
+    z-index: 2;
+    left: 20px;
+    height: 70px;
+    width: 70px;
+    background-color: var(--themecolor);
+    overflow: hidden;
+    padding: 15px;
+    border-radius: 20px 20px 0 0;
+    bottom: 0;
+}
+.leader-box .award-icon::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background: var(--black);
+    width: 100%;
+    height: 100%;
+    transform: rotate(180deg) scale(0);
+    transition: all 0.4s ease-in-out;
+    z-index: -1;
 }
 .leader-box .leadership-content{
     position: relative;
-    border-radius: 6px;
-    padding: 20px 10px 20px 10px;
-    min-height: 100px;
+    padding: 20px 20px 20px 20px;
+    min-height: 126px;
     
 }
 .leader-box .leadership-content p a{
     color: var(--paracolor);
-    font: 700 15px / 1.5 var(--titlefont);
+    font: 600 18px / 1.5 var(--titlefont);
     text-decoration: none;
 }
 .leader-box .leadership-content p a:hover{
     color: var(--themecolor);
 }
 .regions-section{
-    padding-top: 30px;
+    padding: 30px;
     background: #081A3B url('../../assets/bg-region.png') no-repeat center center;
     background-size: cover;
     color: rgba(207, 201, 201, 1);
-    padding-bottom: 20px;
+    border-radius: 30px;
 }
 .regions-section p{
     font: 400 16px/30px var(--parafont);
     color: var(--white);
-    text-align: center;
+}
+.leadership-img::before{
+    content: "";
+    z-index: 1;
+    background-color: var(--white);
+    position: absolute;
+    height: 0;
+    width: 100%;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    transition: .3s;
+    
+    
+}
+.leadership-img::after{
+    content: "";
+    z-index: 1;
+    background-color: var(--white);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    transition: .4s;
+}
+.leadership-img img{
+    transition: .5s;
+}
+.leadership-img:hover img{
+    transform: scale(1.1);
+}
+.leadership-img:hover::before{
+    height: 100%;
+    opacity: .2;
+}
+.leadership-img:hover::after{
+    height: 0%;
+    opacity: .2;
+}
+.leader-box:hover .award-icon::before{
+    transform: rotate(0) scale(1);
 }
