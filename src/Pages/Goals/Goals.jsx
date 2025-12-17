@@ -23,11 +23,8 @@ export default function Goals() {
     },
   ];
   return (
-    <section className='goals_section min-h-screen w-full relative'>
-      <div className="goals-inner absolute inset-0 z-0"
-    style={{
-      background: "radial-gradient(125% 125% at 50% 90%, rgb(255 255 255 / 0%) 40%, rgb(3 62 147) 100%)",
-    }} >
+    <section className='goals_section'>
+      <div className="goals-inner" >
         <Container>
             <Row>
                    <Col xs={12} xl={12} md={12}>
@@ -39,7 +36,8 @@ export default function Goals() {
                     {goals.map((goal, index) => (
                     <Col sm={12} lg={4} md={6} key={index}>
                       <div className={activeIndex === index ? "goal-items active" : "goal-items"} onMouseEnter={() => setActiveIndex(index)}>
-                        <div className='gloal-border'>
+                        <div className='goal-border'/>
+                        <div className='goal-box'>
                         <span className="count">{(index + 1).toString().padStart(2, '0')}</span>
                         <div className='goal-icon'>
                           <LazyLoadImage

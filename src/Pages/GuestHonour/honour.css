@@ -1,3 +1,4 @@
+
 .honour-section{
     padding: 50px 0px;
     clear:both;
@@ -6,15 +7,86 @@
 .honour-section .card{
     background-color:var(--white);
     border-radius: 0px;
-    padding: 32px;
     border-radius: 20px;
     background: rgba(255, 255, 255, 0.10);
-    border: 1px solid #cccccc;
-    /* box-shadow: 0px 8px 16px 0px rgba(82, 122, 187, 0.1); */
+    /* border: 1px solid #cccccc;
+    box-shadow: 0px 8px 16px 0px rgba(82, 122, 187, 0.1); */
 }
 .honour-section h3{
+    font: 700 35px/1.5  var(--parafont);
     color: var(--paracolor);
+    margin: 0 0 0.45em;
+    padding-bottom: 0.10em;
 }
 .honour-section h3 span{
     color: var(--themecolor);
+}
+.honour-section .honour-image{
+    border-radius: 30px;
+}
+
+.honour-contact{
+    background: linear-gradient(106deg, #254299 0%, #6188ff 100%);
+    border-radius: 20px;
+}
+.honour-contact .contact-head{
+    font: 700 20px / 1.5 var(--parafont);
+}
+.honour-contact p{
+    font: 700 16px/30px  var(--parafont);
+}
+.honour-section .honour-contact p a:hover{
+  text-decoration: none;
+}
+
+
+.honour-section .honour-contact .icon-bg{
+    height: 40px;
+    width: 40px;
+    background: var(--white);
+    display: inline-block;
+    color: #fff;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+    line-height: 36px;
+}
+.honour-section .honour-contact .contact-head{
+    font:700 20px/1.5 var(--parafont)
+}
+.honour-section .honour-contact span, .honour-section .honour-contact a{
+    font:500 15px/1.5 var(--parafont);
+    color: #fff;
+}
+.honour-section .honour-contact .cont-icon{
+    position: relative;
+    z-index: 2;
+    color: var(--themecolor);
+}
+.honour-section .honour-contact .icon-bg::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background: var(--black);
+    width: 100%;
+    height: 100%;
+    transform: rotate(180deg) scale(0);
+    transition: all 0.4s 
+ease-in-out;
+    z-index: -1;
+}
+
+
+
+.honour-section .honour-contact p:hover .icon-bg::before{
+    transform: rotate(0) scale(2);
+    z-index: 1;
+}
+.honour-section .honour-contact p:hover .icon-bg{
+    color: #fff;
 }

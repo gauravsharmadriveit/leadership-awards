@@ -290,7 +290,7 @@ main {
 }
 
 .bgsectioncolor .home_title h1{
-  font: 700 38px/1.5  var(--parafont);
+  font: 700 35px/1.5  var(--parafont);
   color: var(--paracolor);
   margin-bottom:10px;
 }

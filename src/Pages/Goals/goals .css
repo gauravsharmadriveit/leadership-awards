@@ -8,7 +8,22 @@
     z-index: 1;
 }
 .goals-inner{
-    padding: 106px 0 110px;
+    padding: 106px 0 110px;  
+    position: relative;
+}
+.goals-inner::before{
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background:
+    radial-gradient(125% 125% at 50% 10%, rgb(3 62 147 / 85%) 20%, rgb(3 17 38) 100%), url(/src/assets/goals-bg.png);
+    opacity: .6;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 .overlay{
     position: absolute;
@@ -22,7 +37,7 @@
 }
 .goals_section .title h2{
     position: relative;
-    font: 700 38px/1.5  var(--parafont);
+    font: 700 35px/1.5  var(--parafont);
     margin: 0 0 0.45em;
     padding-bottom: 0.71em;
     color: var(--white);
@@ -61,8 +76,7 @@
     flex-direction: column;
     justify-content: space-between;
     gap: 30px;
-    min-height: 420px;
-    background: #ffffff1a;
+    min-height: 380px;
     border-radius: 20px;
     height: calc(100% - 30px);
     margin-bottom: 30px;
@@ -70,51 +84,76 @@
     overflow: hidden;
     transition: all .5s ease-in-out;
     z-index: 1;
+    isolation: isolate;
+}
+.goal-items::before{
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    height: 99%;
+    width: 99%;
+    background-color: rgb(7, 26, 52);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.goal-items .gloal-border{
+.goal-items .goal-box{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     height: 100%;
+    position: relative;
+    z-index: 2;
 
 }
 
-.goal-items::before{
-    content: "";
-    /* background-image: linear-gradient(30deg, #ffffff 69%, var(--themecolor) 100%); */
-    background-color: #033e93;
-    opacity: 1;
-    top: 0;
-    right: 35px;
-    width: 100px;
-    height: 150px;
+.goals-inner .goal-border{
+    overflow: hidden;
     position: absolute;
-    z-index: -1;
-    border-radius: 0px 0px 50px 50px;
-    transition: .5s;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    z-index: -2;
 }
+.goals-inner .goal-border::before{
+    content: "";
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transform-origin: left;
+    transform: rotate(0deg);
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    mask: linear-gradient(transparent 0%, white 120%);
+    animation: rotate 10s 
+linear infinite;
+}
+
 
 .goal-items::after{
     content: "";
-    /* background-image: linear-gradient(30deg, #ffffff 69%, var(--themecolor) 100%); */
     background-color: #033e93;
-    opacity: 0.9;
-    top: 0;
-    right: 0;
-    width: 100%;
-    height: 0;
+    top: 2px;
+    right: 60px;
+    border-radius: 0 0 60px 60px;
     position: absolute;
-    z-index: -2;
+    z-index: 0;
+    height: 140px;
+    width: 97px;
     transition: .5s;
-}
+} 
 
 .goal-items.active::after{
-    height: 100%;
+    background-color: var(--white);
 }
-.goal-items.active::before{
-    background: var(--white);
-}
+
 .goal-items.active .count{
     -webkit-text-stroke: 2px #033e93;
 } 
@@ -133,12 +172,14 @@
 
 .goal-items .count {
     font-size: 60px;
+    height: 50px;
+    width: 50px;
     font-weight: 800;
     -webkit-text-stroke: 2px #ffffff;
     -webkit-text-fill-color: transparent;
     position: absolute;
-    right: 5%;
-    top: 20%;
+    right: 30px;
+    top: 25px;
     transform: translate(-50%, -50%);
     opacity: .15;
     z-index: -1;
@@ -152,6 +193,15 @@
 .goal-items:hover{
     transform: translateY(-10px);
   }
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
  
   
   

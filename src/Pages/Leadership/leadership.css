@@ -6,7 +6,7 @@
 
 .leadership-section .title h2 , .regions-section .title h2{
     position: relative;
-    font: 800 30px / 1.5 var(--parafont);
+    font: 700 35px/1.5  var(--parafont);
     margin: 0 0 0.45em;
     padding-bottom: 0.71em;
     color: var(--paracolor);
@@ -27,7 +27,7 @@
     width: 105px;
     height: 3px;
     position: absolute;
-    left: 54px;
+    left: 50%;
     bottom: 0;
     -webkit-transform: translateX(-50%);
     -moz-transform: translateX(-50%);
@@ -37,6 +37,9 @@
 }
 .regions-section .title h2 , .regions-section .title h2 span{ 
     color: var(--white);
+}
+.regions-section .regions-head h2::after{
+    left: 55px;
 }
 .regions-section h2:after{
      background: var(--themecolor);
@@ -102,11 +105,16 @@
     color: var(--themecolor);
 }
 .regions-section{
-    padding: 30px;
-    background: #081A3B url('../../assets/bg-region.png') no-repeat center center;
+    padding: 0px;
+    background: #081A3B url('../../assets/regions-bg.jpg') no-repeat center center;
     background-size: cover;
     color: rgba(207, 201, 201, 1);
     border-radius: 30px;
+    overflow: hidden;
+}
+.regions-section .overlay-bg{
+    background-color: var(--black);
+    opacity: .5;
 }
 .regions-section p{
     font: 400 16px/30px var(--parafont);

@@ -96,16 +96,17 @@ export default function Leadership() {
             </Row>
         </Container>
     </section>
-    <section >
-        <Container className='regions-section'>
-            <Row className='justify-content-center align-items-center'>
-              <Col xs={12} xl={9} md={9}>
-                  <div className='title mb-lg-2 mb-3 position-relative'>
+    <section className='mb-4'>
+        <Container className='regions-section position-relative'>
+            <div className='overlay-bg position-absolute top-0 bottom-0 start-0 end-0 z-0 bg-dark bg-opacity-40'/>
+            <Row className='justify-content-center align-items-center' style={{padding: "50px 30px"}}>
+              <Col xs={12} xl={10} md={10}>
+                  <div className='title regions-head mb-lg-2 mb-3 position-relative'>
                             <h2 className='text-white'>The <span> Regions Covered</span></h2>
                       </div>
-                      <p className='text-white'>The programme is intended to be global, and we hold all of the nominees for the awards against global benchmarks and best practices. By building experience and nurturing relationships, we have been gradually extending our main coverage from the Asia Pacific region to globally.</p>           
+                      <p className='text-white position-relative'>The programme is intended to be global, and we hold all of the nominees for the awards against global benchmarks and best practices. By building experience and nurturing relationships, we have been gradually extending our main coverage from the Asia Pacific region to globally.</p>           
               </Col>  
-              <Col xs={12} xl={3} md={3}></Col>
+              <Col xs={12} xl={2} md={2}></Col>
             </Row>
         </Container>
     </section>
