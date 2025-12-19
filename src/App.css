@@ -373,18 +373,67 @@ ease-in-out;
   text-align: justify;
 }
 
-.award_card {
-  background-color: #f5f7f9;
-  border-radius: 0px;
-  margin-bottom: 10px;
-  padding: 0px;
- 
-  text-align: center;
+.awards_section {
+  padding: 70px 0 70px;
+  background: linear-gradient(280deg, rgb(7 26 52 / 96%) 15.04%, #041936 50.27%);
+  position: relative;
+  overflow: hidden;
+  margin: 40px 20px;
+  border-radius: 30px;
 }
+
+/* overlay layer */
+.bg-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: url(https://framerusercontent.com/images/zpRsnTgdLxVW27scXSVdc6s8uuc.png?scale-down-to=1024&width=4227&height=1507);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.award_card {
+    padding: 15px 15px 50px;
+    border-radius: 20px;
+    background: transparent;
+    z-index: 1;
+    min-height: 370px;
+}
+
+.award_card::before{
+  content: "";
+  position: absolute;
+  border-radius: 20px;
+  padding: 2px;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  -webkit-mask: linear-gradient(var(--white) 0 0) content-box, linear-gradient(var(--white) 0 0);
+  mask-composite: exclude;
+}
+.award_card.odd-card::before{
+  background: linear-gradient(rgba(255, 255, 255, 0.2), #0d6bf3);
+}
+
+.award_card.even-card::before{
+  background: linear-gradient(#0d6bf3, rgba(255, 255, 255, 0.2));
+}
+
 .award_card  a{
   text-decoration: none;
-  color: var(--themecolor);
-  font: 600 15px / 1.5 var(--titlefont);
+  color: var(--white);
+  font: 700 20px / 1.4 var(--titlefont);
+ }
+
+ .award_card a:hover{
+  text-decoration: none;
+ }
+
+ .award-time{
+  font:500 14px/ 1.4 var(--titlefont);
+  color: #eee;
  }
  .award_card  span{
   color: var(--black);
@@ -400,12 +449,10 @@ ease-in-out;
   color: var(--black);
  }
  .award_card:hover  h4{
-  color:var(--themecolor);
-  text-decoration: underline;
+  color:var(--white);
+  text-decoration: none;
  }
-.award_card img{
-  border-radius:0px;
-}
+
 .counter_title span{
   font:800 45px/1.5 var(--titlefont);
 }

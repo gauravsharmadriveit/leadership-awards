@@ -1,5 +1,6 @@
 import React from 'react'
 import {Col , Container ,Row  } from'reactstrap';
+import {Card, CardImg, CardBody, CardTitle, CardText, Button } from "reactstrap";
 import { FaCalendarAlt   } from "react-icons/fa";
 import EventsData from "../data/EventsData.json";
 import { LazyLoadImage } from "react-lazy-load-image-component";
@@ -9,8 +10,9 @@ export default function Upcomingevents() {
         
 
 
-  <section className='bg-white awards_section py-5'>
-  <Container>
+  <section className='awards_section'>
+    <div className='bg-overlay'/>
+  {/* <Container>
     <Row className='justify-content-center'>
       <Col xs="12">
         <div className='award_title text-center mb-5'>
@@ -45,7 +47,27 @@ export default function Upcomingevents() {
         </Col>
       )}
     </Row>
+  </Container> */}
+  <Container>
+    <Row className='justify-content-center'>
+      {EventsData.map((eventdata, index)=>(<Col key={index} lg={3} md={6} sm={12}>
+          <Card className={`award_card position-relative mb-4 ${index % 2 === 0 ? "odd-card" : "even-card"}`}>
+      {/* Card Image */}
+      <CardImg className='award_image'
+        src={eventdata.img}
+        alt='Awards Programmes' 
+      />
+
+      {/* Card Body */}
+      <CardBody className='award_content' style={{padding: 0, marginTop: '25px', }}>
+        <p className='award-time d-flex align-items-center gap-2'><FaCalendarAlt /> {eventdata.date}</p>
+        <h4 className='mb-0'><a href={eventdata.link}>{eventdata.name}</a></h4>
+      </CardBody>
+    </Card>
+      </Col>))}
+    </Row>
   </Container>
+
 </section>
                 
     </React.Fragment>

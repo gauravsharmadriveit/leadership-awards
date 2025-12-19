@@ -49,12 +49,12 @@ const EventsList = () => {
         <Row>
           {awards.map((awardsItem) => (<Col key={awardsItem} lg={3} md={6} sm={12} xs={12}>
             <div className='event-card mb-4'>
-              <div className='award-img'>
+              <div className='event-img'>
                 <LazyLoadImage  src={awardsItem.image} className='' alt='Awards Programmes' />
               </div>
-              <div className='award-content'>
+              <div className='event-content'>
                 <h2 className='event-title'>{awardsItem.title}</h2>
-               <div className='award-links' >
+               <div className='event-links' >
                 {awardsItem.links.map((link, index) => (
                 <p key={index} className='position-relative'><a href={link.url}>{link.label}</a></p>
                ))}
