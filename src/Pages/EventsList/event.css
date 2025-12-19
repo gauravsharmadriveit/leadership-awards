@@ -1,4 +1,4 @@
-.eventlist_bg{
+/* .eventlist_bg{
     background-color: #f5f7f9;
     padding:70px 0;
 }
@@ -43,4 +43,55 @@
 }
 .eventlist_bg .card-body ul li a:hover{
     color: var(--themecolor);
+} */
+
+.event-card{
+    box-shadow: 0 1px 2px rgb(0 0 0 / 10%), 0 2px 4px rgb(0 0 0 / 10%);
+    border-radius: 5px;
+    border: 1px solid #e6ecef;
+    background: #fff;
+    transition: all .5s 
+ease;
+    }
+.award-content{
+    margin: -24px 10px 0 10px;
+    background: #fff;
+    position: relative;
+    border-radius: 6px;
+    padding: 24px 10px 10px 10px;
+    text-align: left;
+    min-height: 412px;
+}
+.award-content .event-title{
+    color: #000;
+    font: 700 18px / 1.5 var(--parafont);
+    border-bottom: 1px solid #eee;
+    padding: 0 0 15px 0;
+}
+.award-content h2{
+    color: #000;
+    font: 700 22px / 1.5 var(--parafont);
+}
+.award-links p a{
+    font: 600 14px/1.2 var(--parafont);
+    text-decoration: none;
+    color: #000
+}
+.award-links p a::before{
+    top: 6px;
+    content: '';
+    position: absolute;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background-color: var(--themecolor);
+    left: 0px;
+}
+
+.award-links p{
+    margin-bottom: 15px;
+    padding-left: 15px;
+}
+.award-img img{
+    border-radius: 5px;
 }

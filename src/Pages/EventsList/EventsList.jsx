@@ -1,5 +1,6 @@
 import React from 'react';
-import { Container, Card, CardImg, CardBody } from 'reactstrap';
+import { Container, Row, Col, Card, CardBody, CardImg} from 'reactstrap';
+import { LazyLoadImage } from 'react-lazy-load-image-component';
 import { Splide, SplideSlide } from '@splidejs/react-splide';
 import '@splidejs/react-splide/css';
 import awards from '../../data/EventListData.json';
@@ -9,7 +10,7 @@ const EventsList = () => {
   return (
     <section className='eventlist_bg'>
       <Container>
-      <Splide
+      {/* <Splide
   options={{
     gap: '1rem',
     perPage: 3,         // default on large screens
@@ -44,7 +45,24 @@ const EventsList = () => {
               </Card>
             </SplideSlide>
           ))}
-        </Splide>
+        </Splide> */}
+        <Row>
+          {awards.map((awardsItem) => (<Col key={awardsItem} lg={3} md={6} sm={12} xs={12}>
+            <div className='event-card mb-4'>
+              <div className='award-img'>
+                <LazyLoadImage  src={awardsItem.image} className='' alt='Awards Programmes' />
+              </div>
+              <div className='award-content'>
+                <h2 className='event-title'>{awardsItem.title}</h2>
+               <div className='award-links' >
+                {awardsItem.links.map((link, index) => (
+                <p key={index} className='position-relative'><a href={link.url}>{link.label}</a></p>
+               ))}
+              </div>
+              </div>
+            </div>
+          </Col>))}
+        </Row>
       </Container>
     </section>
   );

@@ -87,6 +87,6 @@ ease-in-out;
     transform: rotate(0) scale(2);
     z-index: 1;
 }
-.honour-section .honour-contact p:hover .icon-bg{
+.honour-section .honour-contact p:hover .icon-bg .cont-icon{
     color: #fff;
 }

@@ -6,7 +6,7 @@ import Goals from '../Pages/Goals/Goals'
 import Leadership  from '../Pages/Leadership/Leadership'
 import Honour from './GuestHonour/Honour'
 // import HomeCounter from './HomeCounter'
-// import EventsList from './EventsList/EventsList'
+import EventsList from './EventsList/EventsList'
 // import Upcomingevents from './Upcomingevents';
 // import Attend from './Attend/Attend'
 // import PreviousSpeakers from './PreviousSpeakers/PreviousSpeakers'
@@ -22,6 +22,7 @@ export default function Home() {
         <Goals/>
         <Leadership/>
         <Honour/>
+        <EventsList/>   
         {/* <HomeCounter/> 
         <EventsList/>        
         <Upcomingevents/>

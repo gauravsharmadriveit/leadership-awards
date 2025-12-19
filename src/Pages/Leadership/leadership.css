@@ -4,7 +4,7 @@
     background-color: var(--white);
 }
 
-.leadership-section .title h2 , .regions-section .title h2{
+.leadership-section .title h2{
     position: relative;
     font: 700 35px/1.5  var(--parafont);
     margin: 0 0 0.45em;
@@ -13,10 +13,18 @@
     text-transform: capitalize;
 }
 
+.regions-section .title h2{
+    position: relative;
+    font: 700 35px/1.5  var(--parafont);
+    margin: 0 0 0.45em;
+    color: var(--paracolor);
+    text-transform: capitalize;
+}
+
 .leadership-section .title h2 span , .regions-section .title h2 span{
     color: var(--themecolor);
 }
-.leadership-section h2:after , .regions-section h2:after{
+.leadership-section h2:after{
     content: "";
     background: var(--themecolor);
     background: -webkit-linear-gradient(left, #033e93 46%, #fff 46.1%, #fff 54%, #033e93 54.1%);
@@ -39,7 +47,7 @@
     color: var(--white);
 }
 .regions-section .regions-head h2::after{
-    left: 55px;
+    left: 50%;
 }
 .regions-section h2:after{
      background: var(--themecolor);
@@ -105,16 +113,19 @@
     color: var(--themecolor);
 }
 .regions-section{
-    padding: 0px;
-    background: #081A3B url('../../assets/regions-bg.jpg') no-repeat center center;
+    padding: 80px 0px 80px 80px;
+    background: linear-gradient(42deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgb(98 145 212) 100%);
     background-size: cover;
     color: rgba(207, 201, 201, 1);
     border-radius: 30px;
     overflow: hidden;
 }
 .regions-section .overlay-bg{
-    background-color: var(--black);
-    opacity: .5;
+    background: radial-gradient(125% 125% at 50% 10%, rgb(3 62 147 / 85%) 20%, rgb(3 17 38) 100%), url(https://framerusercontent.com/images/owHwWS3i9kWLlXYD1xRdLzP8Ms.png?scale-down-to=1024&width=3600&height=1488);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
 }
 .regions-section p{
     font: 400 16px/30px var(--parafont);
@@ -162,4 +173,23 @@
 }
 .leader-box:hover .award-icon::before{
     transform: rotate(0) scale(1);
+}
+.region-img{
+    width: 360px;
+    position: absolute;
+    right: 0;
+    top: -20px;
+    border-left: 10px solid #ffffff40;
+    border-top: 10px solid #ffffff40;
+    border-radius: 30px 0 0 30px;
+}
+.region-main::before{
+    content:" ";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+.region-img img{
+    border-radius: 20px 0px 20px 20px;
 }
